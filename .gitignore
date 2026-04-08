@@ -1,0 +1,16 @@
+# Robot Framework overrides
+results/
+log.html
+report.html
+output.xml
+credentials.json
+*.png
+*.jpg
+
+# Python overrides
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
